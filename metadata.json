@@ -1,0 +1,5 @@
+
+{
+  "name": "LLM Log → Workflow Compiler",
+  "description": "A 100% client-side deterministic tool that transforms messy LLM conversation logs into structured projects, tasks, and next actions."
+}
